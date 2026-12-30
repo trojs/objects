@@ -321,8 +321,7 @@ const ObjectGenerator = ({ schema } = {}) =>
      */
     getFlatKeys (keys, defaultValue) {
       const result = this.entries().filter(([currentKey]) =>
-        keys.some((key) => currentKey.startsWith(key))
-      )
+        keys.some((key) => currentKey.startsWith(key)))
 
       if (result.length < 1) {
         return defaultValue
@@ -424,8 +423,7 @@ const ObjectGenerator = ({ schema } = {}) =>
      */
     every (callbackFunction) {
       return Object.values(this.original).every((value) =>
-        callbackFunction(value)
-      )
+        callbackFunction(value))
     }
 
     /**
@@ -439,8 +437,7 @@ const ObjectGenerator = ({ schema } = {}) =>
      */
     some (callbackFunction) {
       return Object.values(this.original).some((value) =>
-        callbackFunction(value)
-      )
+        callbackFunction(value))
     }
 
     /**
